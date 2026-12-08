@@ -1,7 +1,8 @@
 [Unit]
 Description=Headplane: Headscale Management Web UI
 After=network.target nginx.service __DEX__.service __HEADSCALE__.service
-Requires=network.target nginx.service __DEX__.service __HEADSCALE__.service
+Wants=__DEX__.service __HEADSCALE__.service
+Requires=network.target nginx.service
 
 [Service]
 User=__HEADSCALE__
