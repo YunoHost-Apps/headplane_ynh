@@ -7,7 +7,7 @@ name = "Headplane"
 description.en = "Advanced UI for Headscale"
 description.fr = "Interface utilisateur avancée pour Headscale"
 
-version = "0.7.1~ynh1"
+version = "0.8.3~ynh1"
 
 maintainers = ["mdtita"]
 
@@ -60,8 +60,8 @@ ram.runtime = "330M"
 [resources]
 
     [resources.sources.main]
-    url = "https://github.com/tale/headplane/archive/refs/tags/v0.7.1.tar.gz"
-    sha256 = "d9c963f195e91929bd194d8c9672932fe07b55192c05c4415f3d6900c4d18374"
+    url = "https://github.com/tale/headplane/archive/refs/tags/v0.8.3.tar.gz"
+    sha256 = "96d3388deb4c338060815277c8976c254dba103d0683595243fb0fdb480b406e"
     autoupdate.strategy = "latest_github_release"
 
     [resources.system_user]
